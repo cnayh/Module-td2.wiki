@@ -1,3 +1,5 @@
+# Privacy Policy
+
 Gyro-Games built the Sci Fi Tower Defense. Module TD 2 New Games 2019 app as a Free app. This SERVICE is provided by Gyro-Games at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
