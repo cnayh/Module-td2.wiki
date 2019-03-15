@@ -24,6 +24,11 @@ Link to privacy policy of third party service providers used by the app
 
 [Unity](https://unity3d.com/legal/privacy-policy)
 
+**Usage of Advertising ID**
+* Usage. The advertising identifier is only used for advertising and user analytics. The status of the “Opt out of Interest-based Advertising” or “Opt out of Ads Personalization” setting is verified on each access of the ID.
+* Association with personally-identifiable information or other identifiers. The advertising identifier is not connected to personally-identifiable information or associated with any persistent device identifier without explicit consent of the user.
+* Respecting users’ selections. If reset, a new advertising identifier will not be connected to a previous advertising identifier or data derived from a previous advertising identifier without the explicit consent of the user. Also, we abide by a user’s “Opt out of Interest-based Advertising” or “Opt out of Ads Personalization” setting. If a user has enabled this setting, we will not use the advertising identifier for creating user profiles for advertising purposes or for targeting users with personalized advertising. Allowed activities include contextual advertising, frequency capping, conversion tracking, reporting and security and fraud detection.
+
 **Log Data**
 
 We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
